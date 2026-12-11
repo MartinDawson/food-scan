@@ -1,0 +1,22 @@
+{
+  "name": "food-scan",
+  "private": true,
+  "type": "module",
+  "description": "Barcode-scanning PWA that saves each scan as a JSON file in a GitHub repo",
+  "scripts": {
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "TZ=Europe/London node --test tests/unit/",
+    "test:e2e": "playwright test --project=e2e",
+    "test:live": "playwright test --project=live",
+    "test:smoke": "playwright test --project=smoke",
+    "serve": "node scripts/serve.mjs",
+    "vendor": "node scripts/vendor.mjs",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "barcode-detector": "3.2.6",
+    "fake-indexeddb": "6.2.9",
+    "zxing-wasm": "3.1.9"
+  }
+}
