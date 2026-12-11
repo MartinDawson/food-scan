@@ -1,0 +1,7 @@
+.handoff/
+node_modules/
+HANDOFF.md
+test-results/
+playwright-report/
+tests/fixtures/*.y4m
+.env*
